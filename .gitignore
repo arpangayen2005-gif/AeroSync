@@ -1,0 +1,7 @@
+app/local.php
+node_modules/
+*.log
+.env
+.DS_Store
+.vscode/
+.idea/

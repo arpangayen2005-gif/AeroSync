@@ -1,0 +1,14 @@
+AeroSync | Laragon quick start
+
+1. Extract so this folder is C:\laragon\www\AeroSync
+2. In Laragon, select PHP 8.3 or 8.4 and click Start All (Apache and MySQL).
+3. Open http://localhost/AeroSync/public/ in your browser.
+4. Create the first administrator with your own email and password (10+ characters).
+5. Pause the clock, then try New flight or Airfield > 3D.
+
+The aerosync database and demo data are created automatically.
+For a custom MySQL password or port, copy app/config.php to app/local.php
+and edit the copy. No Composer or npm setup is needed for the dashboard.
+
+See README.md for the five-minute demo, test command and troubleshooting.
+This is a local simulator. Use fictional passenger data only.

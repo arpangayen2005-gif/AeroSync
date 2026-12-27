@@ -1,0 +1,6 @@
+<IfModule mod_dir.c>
+    DirectoryIndex index.php
+</IfModule>
+<FilesMatch "^(README\.md|\.gitignore|\.env)$">
+    Require all denied
+</FilesMatch>
